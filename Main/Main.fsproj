@@ -6,12 +6,22 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="SupportedIndex.fs" />
+    <Compile Include="Download.fs" />    
+    <Compile Include="Checkpoint.fs" />    
+    <Compile Include="Simulate.fs" />
+    <Compile Include="Backtest.fs" />
     <Compile Include="Program.fs" />
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="Argu" Version="6.2.0" />
+    <PackageReference Include="FsToolkit.ErrorHandling" Version="5.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\PortfolioAnalysis.Data\PortfolioAnalysis.Data.fsproj" />
-    <ProjectReference Include="..\PortifolioAnalysis\PortifolioAnalysis.fsproj" />
+    <ProjectReference Include="..\PortfolioAnalysis\PortfolioAnalysis.fsproj" />
   </ItemGroup>
 
 </Project>
