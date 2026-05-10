@@ -5,7 +5,7 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "PortfolioAnalysis.Data", "PortfolioAnalysis.Data\PortfolioAnalysis.Data.fsproj", "{246CD439-1B5D-4977-8081-614126524EB1}"
 EndProject
-Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "PortifolioAnalysis", "PortifolioAnalysis\PortifolioAnalysis.fsproj", "{A802363E-B33B-4B7B-96FA-4013375E43C2}"
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "PortfolioAnalysis", "PortfolioAnalysis\PortfolioAnalysis.fsproj", "{A802363E-B33B-4B7B-96FA-4013375E43C2}"
 EndProject
 Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "PortfolioAnalysis.Tests", "PortfolioAnalysis.Tests\PortfolioAnalysis.Tests.fsproj", "{42F05636-2482-472D-945D-A33462B786E4}"
 EndProject
