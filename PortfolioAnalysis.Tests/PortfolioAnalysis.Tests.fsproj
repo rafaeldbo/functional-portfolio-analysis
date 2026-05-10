@@ -19,7 +19,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\PortifolioAnalysis\PortifolioAnalysis.fsproj" />
+    <ProjectReference Include="..\PortfolioAnalysis\PortfolioAnalysis.fsproj" />
     <ProjectReference Include="..\PortfolioAnalysis.Data\PortfolioAnalysis.Data.fsproj" />
   </ItemGroup>
 
